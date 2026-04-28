@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Dishant Scientific Calculator</title>
+<style>
+body{font-family:Arial;text-align:center;background:#111;color:#fff}
+input{width:90%;height:50px;font-size:20px;margin:10px}
+button{width:70px;height:50px;font-size:18px;margin:5px;border:none;border-radius:10px;background:#333;color:#fff}
+button:hover{background:#555}
+.credit{margin-top:15px;font-size:14px;color:#aaa}
+</style>
+</head>
+<body>
+
+<h2>Dishant Scientific Calculator</h2>
+<input type="text" id="display">
+
+<br>
+
+<button onclick="calc('sin(')">sin</button>
+<button onclick="calc('cos(')">cos</button>
+<button onclick="calc('tan(')">tan</button>
+<button onclick="calc('sqrt(')">√</button>
+
+<br>
+
+<button onclick="calc('7')">7</button>
+<button onclick="calc('8')">8</button>
+<button onclick="calc('9')">÷</button>
+<button onclick="calc('/')">/</button>
+
+<br>
+
+<button onclick="calc('4')">4</button>
+<button onclick="calc('5')">5</button>
+<button onclick="calc('6')">6</button>
+<button onclick="calc('*')">×</button>
+
+<br>
+
+<button onclick="calc('1')">1</button>
+<button onclick="calc('2')">2</button>
+<button onclick="calc('3')">3</button>
+<button onclick="calc('-')">−</button>
+
+<br>
+
+<button onclick="calc('0')">0</button>
+<button onclick="calc('.')">.</button>
+<button onclick="solve()">=</button>
+<button onclick="calc('+')">+</button>
+
+<br>
+
+<button onclick="clearDisplay()">C</button>
+
+<div class="credit">Made with ❤️ by Dishant Chokhandre</div>
+
+<script>
+function calc(val){
+document.getElementById("display").value += val;
+}
+
+function solve(){
+try{
+document.getElementById("display").value = eval(document.getElementById("display").value);
+}catch{
+alert("Invalid Expression");
+}
+}
+
+function clearDisplay(){
+document.getElementById("display").value="";
+}
+</script>
+
+</body>
+</html>
